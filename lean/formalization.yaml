@@ -1,0 +1,184 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# All paths are relative to lean/.
+version: v0.4
+project:
+  name: Counterexamples in operations research
+  description: Lean 4 proofs accompanying the mathematical guides.
+  authors:
+  - Codex (AI-assisted formalizations)
+  license: NOASSERTION
+sources:
+- title: Bounded regret for priority policies in multiway matching
+  id: ../preprints/multiway-matching/README.md
+  type: research note
+  location: Counterexample
+- title: Logarithmic competition complexity for XOS auctions with static prices
+  id: ../preprints/xos-static/README.md
+  type: research note
+  location: Counterexample
+- title: Inexact Sinkhorn iteration for Markov chain transport distances
+  id: ../preprints/sinkhorn-markov/README.md
+  type: research note
+  location: Counterexample
+- title: Tight pessimistic offline RL near expert coverage
+  id: ../preprints/expert-coverage/README.md
+  type: research note
+  location: Counterexample
+- title: Universal stochastic gradient method without bounded-domain regularization
+  id: ../preprints/universal-sgd/README.md
+  type: research note
+  location: Counterexample
+- title: Unconditional stability implies averagedness in splittings
+  id: ../preprints/splitting-stability/README.md
+  type: research note
+  location: Counterexample
+- title: Low-rank sum of squares spurious minima, ternary quartics
+  id: ../preprints/low-rank-sos/README.md
+  type: research note
+  location: Counterexample
+- title: Critical points of low-rank K-means lie near the planted clustering
+  id: ../preprints/low-rank-kmeans/README.md
+  type: research note
+  location: Counterexample
+- title: Large-stepsize gradient descent for near-homogeneous deep networks
+  id: ../preprints/deep-logistic/README.md
+  type: research note
+  location: Counterexample
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+status:
+  scope: Counterexamples within the models specified in the accompanying guides.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Multiway.counterexample
+    file: Multiway.lean
+    sorry_count: 0
+  - declaration: Multiway.uniform_failure
+    file: Multiway.lean
+    sorry_count: 0
+  - declaration: XosStatic.not_logarithmic
+    file: XosStatic.lean
+    sorry_count: 0
+  - declaration: XosStatic.counterexample
+    file: XosStatic/Family.lean
+    sorry_count: 0
+  - declaration: SinkhornMarkov.no_polylog
+    file: SinkhornMarkov.lean
+    sorry_count: 0
+  - declaration: SinkhornMarkov.error_lower
+    file: SinkhornMarkov.lean
+    sorry_count: 0
+  - declaration: ExpertCoverage.no_polylog_bound
+    file: ExpertCoverage/Separation.lean
+    sorry_count: 0
+  - declaration: ExpertCoverage.published_failure
+    file: ExpertCoverage/Limit.lean
+    sorry_count: 0
+  - declaration: UniversalSGD.no_universal_stochastic_gradient_method
+    file: UniversalSGD/Statement.lean
+    sorry_count: 0
+  - declaration: UniversalSGD.universal_rate_fails_unit_noise
+    file: UniversalSGD/Statement.lean
+    sorry_count: 0
+  - declaration: SplittingStability.counterexample
+    file: SplittingStability.lean
+    sorry_count: 0
+  - declaration: SplittingStability.implication_false
+    file: SplittingStability.lean
+    sorry_count: 0
+  - declaration: LowRankSOS.Ternary.refutation
+    file: LowRankSOS.lean
+    sorry_count: 0
+  - declaration: LowRankSOS.MatPoly.refutation
+    file: LowRankSOS.lean
+    sorry_count: 0
+  - declaration: LowRankSOS.Family.refutation
+    file: LowRankSOS.lean
+    sorry_count: 0
+  - declaration: KMeans.counterexample
+    file: KMeans/Counterexample.lean
+    sorry_count: 0
+  - declaration: KMeans.Mixture.gaussian_counterexample
+    file: KMeans/Gaussian.lean
+    sorry_count: 0
+  - declaration: DeepLogistic.no_rate_threshold
+    file: DeepLogistic.lean
+    sorry_count: 0
+  - declaration: DeepLogistic.no_descent_threshold
+    file: DeepLogistic.lean
+    sorry_count: 0
+review:
+  status: self-assessed
+  notes: Lean build, axiom audit and kernel replay. No independent review of the informal statements is claimed.
+alignment:
+- family: '001'
+  source: ../preprints/multiway-matching/README.md
+  guide: ../preprints/multiway-matching/proof.md
+  target: Multiway
+  declarations:
+  - Multiway.counterexample
+  - Multiway.uniform_failure
+- family: '002'
+  source: ../preprints/xos-static/README.md
+  guide: ../preprints/xos-static/proof.md
+  target: XosStatic
+  declarations:
+  - XosStatic.not_logarithmic
+  - XosStatic.counterexample
+- family: '003'
+  source: ../preprints/sinkhorn-markov/README.md
+  guide: ../preprints/sinkhorn-markov/proof.md
+  target: SinkhornMarkov
+  declarations:
+  - SinkhornMarkov.no_polylog
+  - SinkhornMarkov.error_lower
+- family: '004'
+  source: ../preprints/expert-coverage/README.md
+  guide: ../preprints/expert-coverage/proof.md
+  target: ExpertCoverage
+  declarations:
+  - ExpertCoverage.no_polylog_bound
+  - ExpertCoverage.published_failure
+- family: '005'
+  source: ../preprints/universal-sgd/README.md
+  guide: ../preprints/universal-sgd/proof.md
+  target: UniversalSGD
+  declarations:
+  - UniversalSGD.no_universal_stochastic_gradient_method
+  - UniversalSGD.universal_rate_fails_unit_noise
+- family: '006'
+  source: ../preprints/splitting-stability/README.md
+  guide: ../preprints/splitting-stability/proof.md
+  target: SplittingStability
+  declarations:
+  - SplittingStability.counterexample
+  - SplittingStability.implication_false
+- family: '007'
+  source: ../preprints/low-rank-sos/README.md
+  guide: ../preprints/low-rank-sos/proof.md
+  target: LowRankSOS
+  declarations:
+  - LowRankSOS.Ternary.refutation
+  - LowRankSOS.MatPoly.refutation
+  - LowRankSOS.Family.refutation
+- family: 008
+  source: ../preprints/low-rank-kmeans/README.md
+  guide: ../preprints/low-rank-kmeans/proof.md
+  target: KMeans
+  declarations:
+  - KMeans.counterexample
+  - KMeans.Mixture.gaussian_counterexample
+- family: 009
+  source: ../preprints/deep-logistic/README.md
+  guide: ../preprints/deep-logistic/proof.md
+  target: DeepLogistic
+  declarations:
+  - DeepLogistic.no_rate_threshold
+  - DeepLogistic.no_descent_threshold

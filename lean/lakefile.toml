@@ -1,0 +1,48 @@
+name = "counterexamples"
+defaultTargets = [
+  "DeepLogistic",
+  "ExpertCoverage",
+  "KMeans",
+  "LowRankSOS",
+  "Multiway",
+  "SinkhornMarkov",
+  "SplittingStability",
+  "UniversalSGD",
+  "XosStatic",
+]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.27.0"
+
+[[lean_lib]]
+name = "DeepLogistic"
+
+[[lean_lib]]
+name = "ExpertCoverage"
+
+[[lean_lib]]
+name = "KMeans"
+
+[[lean_lib]]
+name = "LowRankSOS"
+
+[[lean_lib]]
+name = "Multiway"
+
+[[lean_lib]]
+name = "SinkhornMarkov"
+
+[[lean_lib]]
+name = "SplittingStability"
+
+[[lean_lib]]
+name = "UniversalSGD"
+
+[[lean_lib]]
+name = "XosStatic"
