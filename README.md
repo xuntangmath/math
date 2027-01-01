@@ -1,6 +1,6 @@
 # Readme
 
-This collection contains **nine conjectures and their counterexamples** in optimization, decision-making and learning. Each entry pairs the question and its sources with a mathematical proof guide and a Lean 4 formalization. These works need to be independently verified by human researchers.
+This collection contains **ten conjectures and their counterexamples** in optimization, decision-making and learning. Each entry pairs the question and its sources with a mathematical proof guide and a Lean 4 formalization. These works need to be independently verified by human researchers.
 
 Start with the [catalogue](CONTENTS.md) or the [overview PDF](overview.pdf). For a short example, see [why a tree of feasible matches can still give linear regret](preprints/multiway-matching/README.md).
 
@@ -20,7 +20,7 @@ lake exe cache get
 ./verify.sh Multiway
 ```
 
-Run `./verify.sh` without arguments to check all nine libraries.
+Run `./verify.sh` without arguments to check all ten libraries.
 
 ## Repository layout
 

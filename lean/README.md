@@ -31,6 +31,7 @@ Click a family number for the statement and sources. The theorem links go to the
 | [007](../preprints/low-rank-sos/README.md) | [`LowRankSOS`](LowRankSOS.lean) | [`refutation`](LowRankSOS.lean#L29) | [Audit](checks/LowRankSOS/Audit.lean) | 11 | 302 |
 | [008](../preprints/low-rank-kmeans/README.md) | [`KMeans`](KMeans.lean) | [`counterexample`](KMeans/Counterexample.lean#L61) | [Audit](checks/KMeans/Audit.lean) | 18 | 295 |
 | [009](../preprints/deep-logistic/README.md) | [`DeepLogistic`](DeepLogistic.lean) | [`no_rate_threshold`](DeepLogistic.lean#L14) | [Audit](checks/DeepLogistic/Audit.lean) | 8 | 197 |
+| [010](../preprints/higher-order-bilevel/README.md) | [`HigherOrderBilevel`](HigherOrderBilevel.lean) | [`no_polylog_upper_bound`](HigherOrderBilevel/Separation.lean#L67) | [Audit](checks/HigherOrderBilevel/Audit.lean) | 43 | 1019 |
 
 ## What the checks cover
 

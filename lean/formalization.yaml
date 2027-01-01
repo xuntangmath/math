@@ -44,6 +44,10 @@ sources:
   id: ../preprints/deep-logistic/README.md
   type: research note
   location: Counterexample
+- title: Higher-order smooth bilevel complexity
+  id: ../preprints/higher-order-bilevel/README.md
+  type: research note
+  location: Counterexample
 automation:
   methods:
   - method: agent
@@ -114,6 +118,15 @@ status:
   - declaration: DeepLogistic.no_descent_threshold
     file: DeepLogistic.lean
     sorry_count: 0
+  - declaration: HigherOrderBilevel.Initialized.no_polylog_upper_bound
+    file: HigherOrderBilevel/Separation.lean
+    sorry_count: 0
+  - declaration: HigherOrderBilevel.Initialized.initialized_separation
+    file: HigherOrderBilevel/Separation.lean
+    sorry_count: 0
+  - declaration: HigherOrderBilevel.no_uniform_budget
+    file: HigherOrderBilevel/LowerBound.lean
+    sorry_count: 0
 review:
   status: self-assessed
   notes: Lean build, axiom audit and kernel replay. No independent review of the informal statements is claimed.
@@ -182,3 +195,11 @@ alignment:
   declarations:
   - DeepLogistic.no_rate_threshold
   - DeepLogistic.no_descent_threshold
+- family: '010'
+  source: ../preprints/higher-order-bilevel/README.md
+  guide: ../preprints/higher-order-bilevel/proof.md
+  target: HigherOrderBilevel
+  declarations:
+  - HigherOrderBilevel.Initialized.no_polylog_upper_bound
+  - HigherOrderBilevel.Initialized.initialized_separation
+  - HigherOrderBilevel.no_uniform_budget

@@ -2,6 +2,7 @@ name = "counterexamples"
 defaultTargets = [
   "DeepLogistic",
   "ExpertCoverage",
+  "HigherOrderBilevel",
   "KMeans",
   "LowRankSOS",
   "Multiway",
@@ -25,6 +26,9 @@ name = "DeepLogistic"
 
 [[lean_lib]]
 name = "ExpertCoverage"
+
+[[lean_lib]]
+name = "HigherOrderBilevel"
 
 [[lean_lib]]
 name = "KMeans"

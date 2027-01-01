@@ -15,6 +15,7 @@ Each number identifies one question. The question page gives its original wordin
 | [007](#family-007) | [Rank-three sum-of-squares factorizations](preprints/low-rank-sos/README.md) | [Guide](preprints/low-rank-sos/proof.md) · [Lean](lean/LowRankSOS.lean#L29) |
 | [008](#family-008) | [Spurious critical points in low-rank K-means](preprints/low-rank-kmeans/README.md) | [Guide](preprints/low-rank-kmeans/proof.md) · [Lean](lean/KMeans/Counterexample.lean#L61) |
 | [009](#family-009) | [Large steps in deep logistic networks](preprints/deep-logistic/README.md) | [Guide](preprints/deep-logistic/proof.md) · [Lean](lean/DeepLogistic.lean#L14) |
+| [010](#family-010) | [Higher-order methods for bilevel optimization](preprints/higher-order-bilevel/README.md) | [Guide](preprints/higher-order-bilevel/proof.md) · [Lean](lean/HigherOrderBilevel/Separation.lean#L67) |
 
 ## Matching and market design
 
@@ -95,3 +96,13 @@ A partition with $K-1$ singleton clusters gives an exact second-order KKT point 
 With one training example and depth at least two, the product network has $tL_t\to 0$ for every fixed positive stepsize. That refutes the two-sided $\Theta(1/t)$ claim. A separate cubic example defeats every uniform risk-only descent threshold.
 
 [Question and sources](preprints/deep-logistic/README.md) · [Proof guide](preprints/deep-logistic/proof.md) · [`DeepLogistic.no_rate_threshold`](lean/DeepLogistic.lean#L14)
+
+## Bilevel optimization
+
+<a id="family-010"></a>
+
+### 010. [Higher-order smooth bilevel complexity](preprints/higher-order-bilevel/README.md)
+
+Even with the exact lower minimizer at the start, a family of smooth nonlinear lower objectives forces a polynomial gap above $\kappa^{13/6}\varepsilon^{-5/3}$. For every fixed finite $p\ge3$, no fixed power of logarithms closes that gap in the deterministic oracle model.
+
+[Question and sources](preprints/higher-order-bilevel/README.md) · [Proof guide](preprints/higher-order-bilevel/proof.md) · [`HigherOrderBilevel.Initialized.no_polylog_upper_bound`](lean/HigherOrderBilevel/Separation.lean#L67)
